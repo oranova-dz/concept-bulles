@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Schweppes — concept Oranova</title>
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="./img/debut.webp" fetchpriority="high">
+  <script type="module" crossorigin src="./assets/index-Ccz6FTKR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D2DHPSFU.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="shade"></div>
+
+<header>
+  <a href="#ouverture" data-at="0" class="mark">Schweppes</a>
+  <nav aria-label="Sections">
+    <a href="#gouts" data-at="31.5">Les goûts</a>
+    <a href="#distributeur" data-go="#distributeur">Le distributeur</a>
+    <a href="#histoire" data-go="#histoire">Histoire</a>
+    <a href="#questions" data-go="#questions">Questions</a>
+  </nav>
+</header>
+
+<main>
+  <section class="cap hero" id="ouverture"><h1><span class="ln"><i>Schhh…</i></span><span class="ln sub"><i>Elle va parler.</i></span></h1></section>
+  <section class="cap open"><h2><span class="ln"><i>Tssss.</i></span></h2></section>
+
+  <section class="cap taste t-coco" id="gouts"><h2 class="sr">Ananas Coco</h2><p><span class="ln"><i>La plage en canette.</i></span><span class="ln"><i>Le sable en moins.</i></span></p></section>
+  <section class="cap taste t-menthe dark"><h2 class="sr">Citron Menthe</h2><p><span class="ln"><i>Un courant d’air,</i></span><span class="ln"><i>même en août.</i></span></p></section>
+  <section class="cap taste t-mandarine dark"><h2 class="sr">Mandarine</h2><p><span class="ln"><i>Elle s’épluche</i></span><span class="ln"><i>d’un seul doigt.</i></span></p></section>
+  <section class="cap taste t-grenade"><h2 class="sr">Grenadine</h2><p><span class="ln"><i>Une grenade</i></span><span class="ln"><i>qui fait pschitt.</i></span></p></section>
+  <section class="cap taste t-ananas"><h2 class="sr">Ananas Gold Malt</h2><p><span class="ln"><i>Du malt, de l’ananas,</i></span><span class="ln"><i>et zéro alcool.</i></span></p></section>
+  <section class="cap taste t-myrtille"><h2 class="sr">Myrtille Menthe</h2><p><span class="ln"><i>On gardait la violette</i></span><span class="ln"><i>pour la fin.</i></span></p></section>
+
+  <section class="cap end">
+    <h2><span class="ln"><i>Laquelle on ouvre ?</i></span></h2>
+    <a class="cta" href="#distributeur" data-go="#distributeur">Aller au distributeur</a>
+  </section>
+
+<p class="note">Concept non officiel, par Oranova</p>
+<div id="track"></div>
+
+<div id="site">
+  <section class="shop" id="distributeur" data-ink="#14100a">
+    <div class="say">
+      <h2>Appuyez.<br>Ça tombe.</h2>
+      <p class="said" aria-live="polite">La machine accepte les envies, pas les pièces.</p>
+    </div>
+    <div class="machine">
+      <div class="sign" aria-hidden="true"><b>Schweppes</b></div>
+      <div class="glass" role="group" aria-label="Choisir une canette">
+        <button type="button" class="cell" data-id="coco"><img src="./img/c-coco.webp" width="294" height="760" alt=""><span>Ananas Coco</span></button>
+        <button type="button" class="cell" data-id="menthe"><img src="./img/c-menthe.webp" width="294" height="760" alt=""><span>Citron Menthe</span></button>
+        <button type="button" class="cell" data-id="mandarine"><img src="./img/c-mandarine.webp" width="294" height="760" alt=""><span>Mandarine</span></button>
+        <button type="button" class="cell" data-id="grenade"><img src="./img/c-grenade.webp" width="294" height="760" alt=""><span>Grenadine</span></button>
+        <button type="button" class="cell" data-id="ananas"><img src="./img/c-ananas.webp" width="294" height="760" alt=""><span>Gold Malt</span></button>
+        <button type="button" class="cell" data-id="myrtille"><img src="./img/c-myrtille.webp" width="294" height="760" alt=""><span>Myrtille Menthe</span></button>
+      </div>
+      <div class="tray" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <div class="roll" id="histoire" data-ink="#14100a">
+    <h2 class="sr">Histoire</h2>
+    <div class="pin">
+      <article class="sheet" style="--bg:#ffc21a;--fg:#14100a"><div><h3>1783</h3><p>À Genève, Jacob Schweppe, horloger, réussit à enfermer des bulles dans de l’eau.</p></div></article>
+      <article class="sheet" style="--bg:#1d6b1a;--fg:#fff"><div><h3>1851</h3><p>Grande Exposition de Londres. Une fontaine Schweppes coule au milieu du Crystal Palace. Elle est encore dessinée sur les canettes.</p></div></article>
+      <article class="sheet" style="--bg:#a90d28;--fg:#fff"><div><h3>1870</h3><p>L’eau gazeuse rencontre la quinine et l’orange amère. Le tonic part faire le tour du monde.</p></div></article>
+      <article class="sheet" style="--bg:#4b0f74;--fg:#fff"><div><h3>Ici</h3><p>Six canettes au frais, de Tlemcen à Annaba. La violette part toujours la première.</p></div></article>
+      <canvas class="roller" aria-hidden="true"></canvas>
+    </div>
+  </div>
+
+  <section class="questions" id="questions" data-ink="#14100a">
+    <h2>Avant d’ouvrir</h2>
+    <div class="qa">
+      <details open><summary>Pourquoi « Schhh » ?</summary><p>C’est le début du nom, et le bruit de la canette. Jacob Schweppe n’avait sans doute pas prévu la blague.</p></details>
+      <details><summary>Il y a de l’alcool dans Gold Malt ?</summary><p>Non. C’est une boisson au malt et à l’ananas, sans alcool.</p></details>
+      <details><summary>On secoue avant d’ouvrir ?</summary><p>Seulement si la canette est pour quelqu’un d’autre.</p></details>
+      <details><summary>C’est le site officiel ?</summary><p>Non. C’est un concept imaginé par Oranova, une agence web d’Oran. La marque ne l’a pas commandé.</p></details>
+    </div>
+  </section>
+
+  <footer data-ink="#fff">
+    <p class="big" aria-hidden="true"><span>Schhh…</span></p>
+    <div class="foot">
+      <p>Et votre marque, elle fait quel bruit ?</p>
+      <a class="cta" href="https://oranova-agency.com/" target="_blank" rel="noopener">Parler à Oranova</a>
+    </div>
+    <p class="legal">Concept non officiel, par Oranova. Schweppes est une marque de son propriétaire. Images créées pour ce concept.</p>
+  </footer>
+</div>
+</main>
+<div id="veil"></div>
+<div id="load" aria-hidden="true"></div>
+</body>
+</html>
